@@ -120,7 +120,7 @@ ul{
     padding: 0.5rem 1rem;
     background-color: palevioletred;
     border-radius: 8px ;
-    margin-bottom: 1rem ;
+    margin-bottom: 5rem ;
     transition: background-color 0.5s ease;
 }
 .btn-small:hover{
@@ -131,4 +131,26 @@ ul{
     color: beige;
     text-align: center;
     padding: 1.5rem 0;
+}
+.INTRODUCT img{
+    width: 200px;
+    margin-left: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px#e24747;
+}
+.INTRODUCT-mine{
+    text-align: center;
+    font-size: 29px;
+    margin-top: 25px;
+}
+.INTRODUCT{
+   text-align: center;
+   margin-top: 20px;
+   font-size: 18px;
+   color: #ff447cc5;
+   margin-top: 35px; 
+}
+.myleft{
+    text-align: center;
+    background-color: #f5ccff; 
 }
